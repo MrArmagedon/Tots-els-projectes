@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+.logo {
+    width: 520px;
+    margin: 30px auto;
+    display: block;
+}
+
+input {
+    padding: 10px;
+    width: 240px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 6px;
+    border-radius: 25px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+}
+
+/* ----- COLORES TIPOS ----- */
+.fire { background: linear-gradient(45deg, #ff512f, #f09819); }
+.water { background: linear-gradient(45deg, #2193b0, #6dd5ed); }
+.grass { background: linear-gradient(45deg, #56ab2f, #a8e063); }
+.electric { background: linear-gradient(45deg, #f7971e, #ffd200); }
+.psychic { background: linear-gradient(45deg, #c33764, #1d2671); }
+.rock { background: linear-gradient(45deg, #757f9a, #d7dde8); }
+.ground { background: linear-gradient(45deg, #ba8b02, #181818); }
+.bug { background: linear-gradient(45deg, #92fe9d, #00c9ff); }
+.ghost { background: linear-gradient(45deg, #434343, #000000); }
+.ice { background: linear-gradient(45deg, #74ebd5, #acb6e5); }
+.dragon { background: linear-gradient(45deg, #20002c, #cbb4d4); }
+.all { background: linear-gradient(45deg, #2a75bb, #ffcb05); }
+
+/* ----- GRID ----- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.pokemon {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.pokemon:hover {
+    transform: scale(1.08);
+}
+
+.pokemon img {
+    width: 160px;
+}
+
+/* ----- DETALLE ----- */
+.detalle {
+    grid-template-columns: 1fr;
+}
+
+.detalle-card {
+    display: flex;
+    gap: 50px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+    font-size: 1.1rem;
+}
+
+.imagenes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-img {
+    width: 320px;
+}
+
+.switch {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.switch img {
+    width: 70px;
+    cursor: pointer;
+    border-radius: 12px;
+    border: 2px solid #ccc;
+}
+
+.datos {
+    text-align: left;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body{font-family:'Poppins',sans-serif;background:#f2f2f2;text-align:center;margin:0;padding:0;}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 40px;}
+.logo{width:380px;}
+.main-btn{background:#2a75bb;color:white;font-weight:600;padding:12px 28px;border-radius:30px;cursor:pointer;margin:6px;border:none;box-shadow:0 6px 10px rgba(0,0,0,0.25);transition:0.2s;}
+.main-btn:hover{transform:scale(1.1);box-shadow:0 10px 20px rgba(0,0,0,0.35);}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px;}
+.pokemon{background:white;padding:20px;border-radius:20px;cursor:pointer;transition:transform 0.25s;}
+.pokemon:hover{transform:scale(1.08);}
+.pokemon img{width:160px;}
+
+.detalle-card{display:flex;gap:50px;width:100%;margin:auto;padding:30px;font-size:1.1rem;}
+.imagenes{display:flex;flex-direction:column;align-items:center;}
+.main-img{width:320px;}
+.switch{display:flex;gap:10px;margin-top:10px;}
+.switch img{width:70px;cursor:pointer;border-radius:12px;border:2px solid #ccc;}
+.datos{text-align:left;}
+.type{padding:6px 14px;border-radius:20px;color:white;font-weight:600;}
+.fire{background:linear-gradient(45deg,#ff512f,#f09819);}
+.water{background:linear-gradient(45deg,#2193b0,#6dd5ed);}
+.grass{background:linear-gradient(45deg,#56ab2f,#a8e063);}
+.electric{background:linear-gradient(45deg,#f7971e,#ffd200);}
+.psychic{background:linear-gradient(45deg,#c33764,#1d2671);}
+.rock{background:linear-gradient(45deg,#757f9a,#d7dde8);}
+.ground{background:linear-gradient(45deg,#ba8b02,#181818);}
+.bug{background:linear-gradient(45deg,#92fe9d,#00c9ff);}
+.ghost{background:linear-gradient(45deg,#434343,#000);}
+.ice{background:linear-gradient(45deg,#74ebd5,#acb6e5);}
+.dragon{background:linear-gradient(45deg,#20002c,#cbb4d4);}
+.all{background:linear-gradient(45deg,#2a75bb,#ffcb05);}
+
+.hidden{display:none;}
+
+/* BATALLA */
+.battle{display:flex;justify-content:space-around;margin:30px;}
+.hp{width:200px;height:16px;background:#ddd;border-radius:10px;overflow:hidden;}
+.hp div{height:100%;background:#4caf50;border-radius:10px;transition:width 0.3s ease;}
+.shake{animation:shake 0.2s;}
+@keyframes shake{0%{transform:translateX(0);}25%{transform:translateX(-5px);}50%{transform:translateX(5px);}75%{transform:translateX(-5px);}100%{transform:translateX(0);}}
+
+.attacks{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:20px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+
+    <script src="./script.js" type="module"></script>
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/anadir-al-carrito.png">
+
+</head>
+<body>
+
+<h1>Menú del Restaurante</h1>
+
+<h2>Elige tipo de menú</h2>
+<a href="file:///C:/Users/TIC/Desktop/TIC%20-%20Eric%20Vinent/Restaurant%20-%20Eric%20i%20Iker/opcio1.html"><button onclick="elegirMenu('barato')">Menú Barato</button></a>
+<a href="file:///C:/Users/TIC/Desktop/TIC%20-%20Eric%20Vinent/Restaurant%20-%20Eric%20i%20Iker/opcio2.html"><button onclick="elegirMenu('mediano')">Menú Mediano</button></a>
+<a href="file:///C:/Users/TIC/Desktop/TIC%20-%20Eric%20Vinent/Restaurant%20-%20Eric%20i%20Iker/opcio3.html"><button onclick="elegirMenu('vip')">Menú VIP</button></a>
+
+<h2>Crea tus platos</h2>
+<input id="nombre" type="text" placeholder="Nombre del plato:">
+<input id="desc" type="text" placeholder="Descripción del plato:">
+<input id="foto" type="text" placeholder="Foto del plato:">
+<input id="tipo" type="text" placeholder="Tipo del plato:">
+
+<button id="crear-entrante">Añadir entrante al menú</button>
+<button id="crear-primero">Añadir primer plato al menú</button>
+<button id="crear-segundo">Añadir segundo plato al menú</button>
+<button id="crear-postre">Añadir postre al menú</button>
+
+<div>
+    <ul id="lista"></ul>
+</div>
+
+</body>
+
+</html>

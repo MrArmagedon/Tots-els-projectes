@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+
+    <script src="./scriptCaro.js" type="module"></script>
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/anadir-al-carrito.png">
+
+</head>
+
+<body>
+
+<div id="entrantes" class="seccion">
+  <h2>Entrantes</h2>
+  <button id="entr-ensalada" onclick="añadirPedido('Entrante', 'Ensalada')">Ensalada con plumas de ave codorniza</button>
+  <button id="entr-patatas" onclick="añadirPedido('Entrante', 'Patatas')">Patatas bravas con salsa "Xavi Martí"</button>
+  <button id="entr-ceviche" onclick="añadirPedido('Entrante', 'Ceviche')">Ceviche a la luciana</button>
+  <button id="entr-leche" onclick="añadirPedido('Entrante', 'Leche')">Leche de tigre Danés</button>
+</div>
+    
+<div id="primeros" class="seccion">
+  <h2>Primer Plato</h2>
+  <button id="1-calamar" onclick="añadirPedido('Primer plato', 'Calamar')">Calamarcitos fritos de la valle del Cerrú</button>
+  <button id="1-tosta" onclick="añadirPedido('Primer plato', 'Tosta')">Tosta de escalivada a la salsa luchiesse</button>
+  <button id="1-arroz" onclick="añadirPedido('Primer plato', 'Arroz')">Arroz frito cocinado a la cumbia venezolana</button>
+  <button id="1-penne" onclick="añadirPedido('Primer plato', 'Penne')">Penne al pesto</button>
+</div>
+
+<div id="segundos" class="seccion">
+  <h2>Segundo Plato</h2>
+  <button id="2-pollo" onclick="añadirPedido('Segundo plato', 'Pollo')">Pollo a la brasa de Colombia</button>
+  <button id="2-pescado" onclick="añadirPedido('Segundo plato', 'Pescado')">Pescado azul Marrechí</button>
+  <button id="2-filete" onclick="añadirPedido('Segundo plato', 'Filete')">Filete de paloma a la brasa</button>
+  <button id="2-lasaña" onclick="añadirPedido('Segundo plato', 'Lasaña')">Lasaña de hojitas i boletus</button>
+</div>
+
+<div id="postres" class="seccion">
+  <h2>Postres</h2>
+  <button id="postre-tarta" onclick="añadirPedido('Postre', 'Tarta')">Tarta de queso azul</button>
+  <button id="postre-helado" onclick="añadirPedido('Postre', 'Helado')">Helado de trufa trufada</button>
+  <button id="postre-cookie" onclick="añadirPedido('Postre', 'Cookie')">Choco cookie de plug</button>
+  <button id="postre-torrija" onclick="añadirPedido('Postre', 'Torrija')">Torrija al Red Label</button>
+</div>
+
+<div>
+<button id="crear-pedido" onclick="crearPedido()">Crear pedido</button>
+<button id="mostrar-pedido" onclick="mostrarPedidos()">Ver todos los pedidos</button>
+</div>
+
+<div>
+    <ul id="lista"></ul>
+</div>
+
+<h2>Pedidos realizados</h2>
+<ul id="listaPedidos"></ul>
+
+</body>

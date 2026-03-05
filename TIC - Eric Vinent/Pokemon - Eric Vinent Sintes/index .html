@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/1280px-International_Pok%C3%A9mon_logo.svg.png" alt="Pokémon">
+    <button id="playBtn">🎮 JUGAR</button>
+</header>
+
+<div class="buscador">
+    <input type="text" id="nom1" placeholder="Nombre o número">
+    <button class="main-btn" id="button">Buscar</button>
+</div>
+
+<div class="tipos">
+    <button class="fire" data-type="fire">Fuego</button>
+    <button class="water" data-type="water">Agua</button>
+    <button class="grass" data-type="grass">Planta</button>
+    <button class="electric" data-type="electric">Eléctrico</button>
+    <button class="psychic" data-type="psychic">Psíquico</button>
+    <button class="rock" data-type="rock">Roca</button>
+    <button class="ground" data-type="ground">Tierra</button>
+    <button class="bug" data-type="bug">Bicho</button>
+    <button class="ghost" data-type="ghost">Fantasma</button>
+    <button class="ice" data-type="ice">Hielo</button>
+    <button class="dragon" data-type="dragon">Dragón</button>
+    <button class="main-btn" id="tots">Todos</button>
+</div>
+
+<div id="resultat" class="grid"></div>
+
+<!-- MODO JUEGO -->
+<div id="gameScreen" class="hidden">
+    <h2>Elige tus 3 Pokémon</h2>
+    <div id="teamSelect" class="grid"></div>
+    <button id="startBattle" class="main-btn">Comenzar Batalla</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+/* ========== RESET GENERAL ========== */
+* {
+    margin: 0; /* Elimina cualquier margen predeterminado aplicado por el navegador a todos los elementos, asegurando que no haya espacios inesperados fuera de los elementos. */
+    padding: 0; /* Elimina cualquier padding o espacio interior predeterminado de todos los elementos para tener control total sobre los espacios internos. */
+    box-sizing: border-box; /* Cambia el modelo de caja para que el ancho y alto de los elementos incluyan el contenido, el padding y el borde. Esto facilita el control del tamaño real de los elementos y evita cálculos confusos. */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    /* Define la familia de fuentes para todo el texto del cuerpo.
+       Intenta usar 'Segoe UI' primero, si no está disponible, prueba Tahoma, luego Geneva, luego Verdana, y finalmente cualquier fuente sans-serif genérica.
+       Esto garantiza un texto legible y consistente en diferentes sistemas. */
+    background-color: #000; /* El color de fondo de la página es negro puro (#000000), creando un diseño oscuro. */
+    color: #fff; /* El color del texto por defecto es blanco, para que contraste con el fondo negro y sea legible. */
+    line-height: 1.6; /* Define la altura de línea (espacio vertical entre líneas de texto) como 1.6 veces el tamaño de fuente, mejorando la legibilidad del texto. */
+    font-size: 1.1rem; /* El tamaño de la fuente se ajusta a 1.1rem, que es ligeramente más grande que el tamaño base (normalmente 16px), para mejorar la lectura. */
+}
+
+a {
+    color: #d4af37; /* El color del texto para los enlaces es dorado (hexadecimal #d4af37), destacándolos visualmente del texto normal. */
+    text-decoration: none; /* Se elimina el subrayado predeterminado que tienen los enlaces, para un diseño más limpio. */
+    transition: color 0.3s; /* Se añade una transición suave de 0.3 segundos para el cambio de color, haciendo que los efectos visuales al interactuar con el enlace sean fluidos y agradables. */
+}
+
+a:hover {
+    color: #fff; /* Cuando el usuario pasa el cursor sobre un enlace, su color cambia a blanco para destacar la interacción. */
+}
+
+/* ========== HEADER ========== */
+header {
+    background-color: #111; /* Fondo oscuro para el encabezado, un gris casi negro (#111111), separándolo visualmente del resto de la página. */
+    display: flex; /* Utiliza Flexbox para alinear y distribuir los elementos hijos del header en una fila. */
+    justify-content: space-between; /* Distribuye los elementos hijos horizontalmente, con el máximo espacio posible entre ellos (uno a la izquierda, otro a la derecha). */
+    align-items: center; /* Centra verticalmente todos los elementos dentro del header, alineándolos en el centro del eje vertical. */
+    padding: 20px 40px; /* Espacio interno: 20px arriba y abajo, 40px a los lados, para separar el contenido de los bordes del header. */
+    flex-wrap: wrap; /* Permite que los elementos dentro del header se envuelvan a una nueva línea si no caben en una sola fila, mejorando la adaptabilidad. */
+    border-bottom: 1px solid #333; /* Añade una línea gris oscura (casi negra) en la parte inferior del header para separar visualmente el header del contenido siguiente. */
+}
+
+header img {
+    height: 90px; /* Define la altura fija de la imagen dentro del header (como un logo), asegurando un tamaño consistente y proporcional. */
+    /* Comentario: antes era 60px, se aumentó para mayor visibilidad. */
+}
+
+header nav ul {
+    display: flex; /* La lista de navegación se organiza en línea horizontal usando Flexbox. */
+    gap: 20px; /* Se agrega un espacio horizontal uniforme de 20px entre cada elemento de la lista, evitando que estén muy juntos. */
+    list-style: none; /* Se elimina el estilo de lista predeterminado (los puntos o numeración). */
+}
+
+header nav ul li {
+    font-weight: bold; /* El texto de los elementos de navegación está en negrita para mayor énfasis. */
+    color: #fff; /* El texto es blanco para contrastar con el fondo oscuro del header. */
+    padding: 5px 10px; /* Espacio interno dentro de cada item para aumentar el área clicable y mejorar la apariencia. */
+    transition: background 0.3s; /* Añade una transición suave de 0.3 segundos al cambio de fondo cuando se pasa el cursor, para un efecto visual agradable. */
+}
+
+header nav ul li:hover {
+    background-color: #d4af37; /* Cambia el fondo a dorado cuando el usuario pasa el cursor sobre el elemento, destacándolo. */
+    color: #000; /* El texto cambia a negro para mantener buen contraste sobre el fondo dorado. */
+    border-radius: 5px; /* Bordes redondeados en el fondo para suavizar la apariencia del resaltado. */
+}
+
+button {
+    display: none; /* Oculta cualquier botón que pueda estar presente, indicando que no se usa actualmente en esta versión del CSS. */
+}
+
+/* ========== SECCIONES GENERALES ========== */
+section {
+    padding: 60px 40px; /* Espacio interno generoso en cada sección: 60px arriba y abajo, 40px a los lados, para dar aire y separar contenido. */
+    border-bottom: 1px solid #222; /* Línea divisoria sutil y oscura debajo de cada sección para diferenciarlas visualmente. */
+}
+
+section h2 {
+    color: #d4af37; /* El color de los títulos secundarios (h2) es dorado para mantener la paleta de colores. */
+    margin-bottom: 20px; /* Espacio debajo del título para separar del texto siguiente. */
+    font-size: 2.5em; /* Tamaño grande para los títulos secundarios, 2.5 veces el tamaño base de fuente para que resalten. */
+}
+
+section p {
+    margin-bottom: 20px; /* Espacio debajo de cada párrafo para evitar que el texto esté muy junto y mejorar legibilidad. */
+    max-width: 800px; /* Limita el ancho máximo del párrafo para que las líneas no sean demasiado largas y dificulten la lectura. */
+}
+
+/* ========== HOME ========== */
+#home {
+    text-align: center; /* Todo el contenido dentro del contenedor con id "home" se centra horizontalmente. */
+}
+
+#home h1 {
+    font-size: 3em; /* El título principal es muy grande, 3 veces el tamaño base, para atraer la atención. */
+    margin-bottom: 10px; /* Espacio pequeño debajo del título para separar del siguiente contenido. */
+}
+
+#home h1 b {
+    color: #d4af37; /* El texto en negrita dentro del h1 se pinta de color dorado para destacarlo aún más. */
+}
+
+#home img {
+    margin-top: 30px; /* Espacio de 30px encima de la imagen para separarla del contenido anterior. */
+    max-width: 300px; /* El ancho máximo de la imagen es 300px, para evitar que sea demasiado grande en pantallas grandes. */
+    border-radius: 10px; /* Bordes ligeramente redondeados para darle un aspecto más amigable y moderno a la imagen. */
+    border: 3px solid #d4af37; /* Borde sólido dorado alrededor de la imagen para resaltarla visualmente. */
+}
+
+.home-subtitle {
+    margin-top: 20px; /* Espacio arriba del subtítulo para separarlo del contenido anterior. */
+    font-size: 1.2rem; /* Tamaño de fuente ligeramente mayor que el tamaño base, para dar importancia al subtítulo. */
+    text-align: center; /* Centra el texto del subtítulo dentro del contenedor. */
+    max-width: 600px; /* Limita el ancho máximo para mejorar la legibilidad y evitar que el texto se extienda demasiado. */
+    margin-left: auto; /* Centra el contenedor horizontalmente, dejando márgenes automáticos a los lados. */
+    margin-right: auto; /* Igual que arriba, para centrar el elemento horizontalmente. */
+}
+
+/* ========== SERVICES ========== */
+#services div {
+    display: flex; /* Usa Flexbox para organizar los elementos hijos (servicios) horizontalmente. */
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en varias filas si no caben en una sola línea. */
+    gap: 30px; /* Espacio de 30px entre los elementos hijos para que no estén pegados. */
+    margin-top: 30px; /* Espacio superior para separar el bloque de servicios del contenido anterior. */
+}
+
+#services div>div {
+    flex: 1; /* Cada servicio toma espacio flexible dentro del contenedor, expandiéndose o contrayéndose según el espacio disponible. */
+    background-color: #111; /* Fondo oscuro para cada caja de servicio, similar al header, para consistencia. */
+    padding: 20px; /* Espacio interno alrededor del contenido del servicio para mejorar presentación y legibilidad. */
+    border: 1px solid #333; /* Borde gris oscuro para delimitar cada caja de servicio. */
+    border-radius: 10px; /* Bordes redondeados para suavizar la apariencia visual de las cajas. */
+    min-width: 250px; /* Ancho mínimo para evitar que las cajas se hagan demasiado pequeñas en pantallas estrechas. */
+    transition: transform 0.3s; /* Transición suave para transformaciones como movimiento o escalado, para efectos visuales al interactuar. */
+}
+
+#services div>div:hover {
+    transform: translateY(-5px); /* Al pasar el cursor sobre un servicio, la caja se eleva 5px hacia arriba, dando sensación de interactividad y profundidad. */
+}
+
+#services a {
+    display: inline-block; /* Permite que el enlace tenga propiedades de bloque en línea, como padding y margen. */
+    margin-top: 30px; /* Separa el enlace del contenido previo para evitar que esté demasiado cerca. */
+    padding: 10px 20px; /* Espacio interno para que el botón sea fácil de clicar y tenga buen aspecto. */
+    background-color: #d4af37; /* Fondo dorado para que el botón resalte y llame la atención. */
+    color: #000; /* Texto negro para buen contraste con el fondo dorado del botón. */
+    border-radius: 5px; /* Bordes redondeados para un estilo moderno y agradable. */
+    font-weight: bold; /* Texto en negrita para destacar el texto del botón. */
+    transition: background 0.3s; /* Transición suave para el cambio de fondo cuando se interactúa con el botón. */
+}
+
+#services a:hover {
+    background-color: #fff; /* Cambia el fondo del botón a blanco cuando el usuario pasa el cursor sobre él, indicando interactividad. */
+}
+
+/* ========== ABOUT ========== */
+#about {
+    display: flex; /* Usa Flexbox para alinear y distribuir el contenido del contenedor "about". */
+    flex-direction: column; /* Apila los elementos verticalmente (uno debajo del otro). */
+    align-items: center; /* Centra los elementos horizontalmente dentro del contenedor. */
+    text-align: center; /* Centra el texto dentro del contenedor, para que todo quede alineado al centro. */
+}
+
+#about img {
+    max-width: 400px; /* Limita el ancho máximo de la imagen para que no sea demasiado grande y mantenga proporciones adecuadas dentro del diseño. */
+    border-radius: 15px; /* Bordes redondeados bastante pronunciados para darle un estilo suave y moderno a la imagen. */
+    margin-top: 30px; /* Espacio de 30px arriba para separar la imagen del contenido anterior. */
+    border: 3px solid #d4af37; /* Borde sólido dorado alrededor de la imagen para destacarla visualmente y mantener la coherencia de color. */
+}
+
+/* ========== WORK - GALERÍA DE IMÁGENES ========== */
+#work div {
+    display: grid; /* Usa CSS Grid para organizar la galería de imágenes en una cuadrícula. */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    /* Define las columnas de la cuadrícula:
+       - "auto-fit": intenta acomodar tantas columnas como quepan.
+       - "minmax(200px, 1fr)": cada columna debe tener al menos 200px y puede crecer hasta ocupar el espacio disponible.
+       Esto hace que la galería sea responsiva y se adapte al ancho del contenedor. */
+    gap: 20px; /* Espacio de 20px entre filas y columnas para separar las imágenes. */
+    margin-top: 30px; /* Espacio superior para separar la galería de secciones anteriores. */
+}
+
+#work img {
+    width: 100%; /* Cada imagen ocupa todo el ancho del contenedor de su celda, ajustándose perfectamente. */
+    height: 200px; /* Altura fija para todas las imágenes, asegurando uniformidad en la cuadrícula. */
+    object-fit: cover; /* La imagen se recorta para cubrir todo el espacio sin deformarse, manteniendo proporciones pero llenando el área. */
+    border-radius: 10px; /* Bordes redondeados para suavizar el aspecto visual de las imágenes. */
+    border: 2px solid #d4af37; /* Borde dorado alrededor de cada imagen para destacar cada foto. */
+    transition: transform 0.3s, box-shadow 0.3s; /* Transiciones suaves para efectos de transformación y sombra al interactuar. */
+}
+
+#work img:hover {
+    transform: scale(1.05); /* Al pasar el cursor sobre la imagen, esta se amplía ligeramente (5% más grande) para destacar la interacción. */
+    box-shadow: 0 0 10px #d4af37; /* Añade una sombra dorada alrededor de la imagen al hacer hover para resaltar aún más. */
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background-color: #111; /* Fondo oscuro para el pie de página, en coherencia con el header y secciones. */
+    color: #fff; /* Texto blanco para buen contraste y legibilidad sobre el fondo oscuro. */
+    text-align: center; /* Centra todo el texto dentro del footer. */
+    padding: 40px 20px; /* Espacio interno amplio: 40px arriba y abajo, 20px a los lados para dar aire al contenido. */
+    border-top: 1px solid #333; /* Línea divisoria en la parte superior para separar visualmente el footer del contenido anterior. */
+}
+
+footer a {
+    color: #d4af37; /* Los enlaces dentro del footer son dorados para destacarse y mantener la paleta de colores. */
+}
+
+footer ul {
+    display: flex; /* Organiza los elementos de la lista en una fila horizontal. */
+    justify-content: center; /* Centra horizontalmente los elementos dentro del footer. */
+    gap: 20px; /* Espacio de 20px entre cada elemento de la lista para separación visual. */
+    list-style: none; /* Quita los puntos o marcadores de la lista para un estilo limpio. */
+    margin-top: 20px; /* Espacio arriba de la lista para separarla del contenido anterior dentro del footer. */
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    #services div {
+        flex-direction: column; /* En pantallas pequeñas (menores o iguales a 768px), apila los servicios verticalmente en lugar de en fila. */
+    }
+
+    header {
+        flex-direction: column; /* En móviles, el header organiza sus elementos apilados verticalmente para mejor uso del espacio. */
+        align-items: flex-start; /* Alinea los elementos del header al inicio horizontalmente para un diseño más natural en columnas. */
+    }
+
+    header nav ul {
+        flex-direction: column; /* El menú de navegación se convierte en vertical en dispositivos móviles para facilitar la lectura y clic. */
+        gap: 10px; /* Reduce el espacio entre los ítems del menú para que no ocupe tanto espacio vertical. */
+        margin-top: 20px; /* Añade espacio encima del menú para separar de otros elementos del header. */
+    }
+
+    #about {
+        padding: 40px 20px; /* Reduce el padding del área 'about' en móviles para aprovechar mejor el espacio limitado. */
+    }
+
+    #work img {
+        height: 180px; /* Reduce la altura de las imágenes de la galería en móviles para que encajen mejor en pantallas pequeñas. */
+    }
+}
